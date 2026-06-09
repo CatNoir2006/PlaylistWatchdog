@@ -1,0 +1,31 @@
+# .gitignore for Playlist Watchdog
+
+# .NET Build files
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Node/Vite Build files
+node_modules/
+dist/
+.npm
+*.log
+
+# SQLite Databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# IDE / Editor folders
+.idea/
+.vscode/
+*.suo
+*.user
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db

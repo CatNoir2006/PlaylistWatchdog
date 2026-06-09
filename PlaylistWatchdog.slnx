@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PlaylistWatchdog.Backend/PlaylistWatchdog.Backend.csproj" />
+  </Folder>
+</Solution>

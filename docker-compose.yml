@@ -1,0 +1,21 @@
+services:
+  watchdog:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: playlistwatchdog:latest
+    ports:
+      - "8080:8080"
+    environment:
+      # Set to "true" to enable the optional admin authentication middleware
+      SECURITY_ENABLED: "false"
+      # Change the admin password when SECURITY_ENABLED is true
+      ADMIN_PASSWORD: "admin"
+      # Enable automatic self‑update of yt‑dlp binary at runtime
+      AUTO_UPDATE_YTDLP: "true"
+      # Max amount of items to fetch from a YouTube playlist (default 10000)
+      MAX_PLAYLIST_ITEMS: "10000"
+    volumes:
+      # Persist SQLite DB between container restarts
+      - ./data:/app/data
+    restart: never
